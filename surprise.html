@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Be My Valentine ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', sans-serif;
+            color: white;
+            text-align: center;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            max-width: 350px;
+        }
+
+        h1 {
+            font-size: 2.2em;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 1.1em;
+            margin-bottom: 25px;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 1em;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            margin: 10px;
+            transition: transform 0.2s;
+        }
+
+        .yes {
+            background-color: #ff4d6d;
+            color: white;
+        }
+
+        .no {
+            background-color: white;
+            color: #ff4d6d;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+        }
+
+        #message {
+            margin-top: 20px;
+            font-size: 1.3em;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Hey Love ❤️</h1>
+        <p>
+            Every moment with you makes my world brighter.<br>
+            So I have one important question…
+        </p>
+
+        <h2>Hey Beby💕Will you be my Valentine? 💖</h2>
+
+        <button class="yes" onclick="sayYes()">Yes 💕</button>
+        <button class="no" onclick="sayNo()">No 🙈</button>
+
+        <div id="message"></div>
+    </div>
+
+    <script>
+        function sayYes() {
+            document.getElementById("message").innerHTML =
+                "Yaaay! 💘 You just made me the happiest person ever 😍";
+        }
+
+        function sayNo() {
+            document.getElementById("message").innerHTML =
+                "woops..you just killed one soul😢😢 ";
+        }
+    </script>
+
+</body>
+</html>
